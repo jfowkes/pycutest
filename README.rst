@@ -20,7 +20,7 @@ Installing CUTEst on Linux
 --------------------------
 Here we detail the new installation approach using the `meson build system <https://mesonbuild.com/>`_, alternative installation approaches (including the traditional installation approach) are described in the `install docs <https://jfowkes.github.io/pycutest/_build/html/install.html#installing-cutest-on-linux>`_.
 
-You will need to install meson (:code:`apt install meson` on Ubuntu) and three packages: `SIFDecode <https://github.com/ralna/SIFDecode>`_, `CUTEst <https://github.com/ralna/CUTEst>`_ and `MASTSIF <https://bitbucket.org/optrove/sif>`_. To keep things simple, clone all three packages into the same directory:
+You will need to install meson (:code:`apt install meson` on Ubuntu) and three packages: `SIFDecode <https://github.com/ralna/SIFDecode>`_, `CUTEst <https://github.com/ralna/CUTEst>`_ and `MASTSIF <https://github.com/ralna/SIF>`_. To keep things simple, clone all three packages into the same directory:
 
 .. code-block:: bash
 
@@ -28,7 +28,7 @@ You will need to install meson (:code:`apt install meson` on Ubuntu) and three p
     $ cd cutest
     $ git clone https://github.com/ralna/SIFDecode ./sifdecode
     $ git clone https://github.com/ralna/CUTEst ./cutest
-    $ git clone https://bitbucket.org/optrove/sif ./mastsif
+    $ git clone https://github.com/ralna/SIF ./mastsif
 
 Note that :code:`mastsif` contains all the test problem definitions and
 is therefore quite large. If you're short on space you may want to copy
@@ -90,7 +90,7 @@ Then you can easily install `GCC <https://gcc.gnu.org/>`_ and the `meson build s
 
     $ brew install gcc meson
 
-CUTEst can now be installed using the `meson build system <https://mesonbuild.com/>`_. You will need to install three packages: `SIFDecode <https://github.com/ralna/SIFDecode>`_, `CUTEst <https://github.com/ralna/CUTEst>`_ and `MASTSIF <https://bitbucket.org/optrove/sif>`_. To keep things simple, clone all three packages into the same directory:
+CUTEst can now be installed using the `meson build system <https://mesonbuild.com/>`_. You will need to install three packages: `SIFDecode <https://github.com/ralna/SIFDecode>`_, `CUTEst <https://github.com/ralna/CUTEst>`_ and `MASTSIF <https://github.com/ralna/SIF>`_. To keep things simple, clone all three packages into the same directory:
 
 .. code-block:: bash
 
@@ -98,7 +98,7 @@ CUTEst can now be installed using the `meson build system <https://mesonbuild.co
     $ cd cutest
     $ git clone https://github.com/ralna/SIFDecode ./sifdecode
     $ git clone https://github.com/ralna/CUTEst ./cutest
-    $ git clone https://bitbucket.org/optrove/sif ./mastsif
+    $ git clone https://github.com/ralna/SIF ./mastsif
 
 Note that :code:`mastsif` contains all the test problem definitions and
 is therefore quite large. If you're short on space you may want to copy

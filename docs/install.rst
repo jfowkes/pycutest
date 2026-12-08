@@ -21,7 +21,7 @@ Installing CUTEst on Linux
 New Approach: Installing CUTEst using Meson
 """""""""""""""""""""""""""""""""""""""""""
 This is the new installation approach using the `meson build system <https://mesonbuild.com/>`_, alternative installation approaches are detailed below.
-You will need to install meson (:code:`apt install meson` on Ubuntu) and three packages: `SIFDecode <https://github.com/ralna/SIFDecode>`_, `CUTEst <https://github.com/ralna/CUTEst>`_ and `MASTSIF <https://bitbucket.org/optrove/sif>`_. To keep things simple, clone all three packages into the same directory:
+You will need to install meson (:code:`apt install meson` on Ubuntu) and three packages: `SIFDecode <https://github.com/ralna/SIFDecode>`_, `CUTEst <https://github.com/ralna/CUTEst>`_ and `MASTSIF <https://github.com/ralna/SIF>`_. To keep things simple, clone all three packages into the same directory:
 
  .. code-block:: bash
 
@@ -29,7 +29,7 @@ You will need to install meson (:code:`apt install meson` on Ubuntu) and three p
     $ cd cutest
     $ git clone https://github.com/ralna/SIFDecode ./sifdecode
     $ git clone https://github.com/ralna/CUTEst ./cutest
-    $ git clone https://bitbucket.org/optrove/sif ./mastsif
+    $ git clone https://github.com/ralna/SIF ./mastsif
 
 Note that :code:`mastsif` contains all the test problem definitions and
 is therefore quite large. If you're short on space you may want to copy
@@ -78,7 +78,7 @@ In this case you will also need to set the :code:`SIFDECODE` and :code:`CUTEST` 
 Traditional Approach: Installing CUTEst using Bash Script
 """""""""""""""""""""""""""""""""""""""""""""""""""""""""
 This is the traditional installation approach using the bash install script. 
-You will need to install four packages: `ARCHDefs <https://github.com/ralna/ARCHDefs>`_, `SIFDecode <https://github.com/ralna/SIFDecode>`_, `CUTEst <https://github.com/ralna/CUTEst>`_ and `MASTSIF <https://bitbucket.org/optrove/sif>`_. To keep things simple, install all four packages in the same directory:
+You will need to install four packages: `ARCHDefs <https://github.com/ralna/ARCHDefs>`_, `SIFDecode <https://github.com/ralna/SIFDecode>`_, `CUTEst <https://github.com/ralna/CUTEst>`_ and `MASTSIF <https://github.com/ralna/SIF>`_. To keep things simple, install all four packages in the same directory:
 
  .. code-block:: bash
 
@@ -87,7 +87,7 @@ You will need to install four packages: `ARCHDefs <https://github.com/ralna/ARCH
     $ git clone https://github.com/ralna/ARCHDefs ./archdefs
     $ git clone https://github.com/ralna/SIFDecode ./sifdecode
     $ git clone https://github.com/ralna/CUTEst ./cutest
-    $ git clone https://bitbucket.org/optrove/sif ./mastsif
+    $ git clone https://github.com/ralna/SIF ./mastsif
 
 Note that :code:`mastsif` contains all the test problem definitions and
 is therefore quite large. If you're short on space you may want to copy
@@ -138,7 +138,7 @@ Then you can easily install `GCC <https://gcc.gnu.org/>`_ and the `meson build s
 
     $ brew install gcc meson
 
-CUTEst can now be installed using the `meson build system <https://mesonbuild.com/>`_. You will need to install three packages: `SIFDecode <https://github.com/ralna/SIFDecode>`_, `CUTEst <https://github.com/ralna/CUTEst>`_ and `MASTSIF <https://bitbucket.org/optrove/sif>`_. To keep things simple, clone all three packages into the same directory:
+CUTEst can now be installed using the `meson build system <https://mesonbuild.com/>`_. You will need to install three packages: `SIFDecode <https://github.com/ralna/SIFDecode>`_, `CUTEst <https://github.com/ralna/CUTEst>`_ and `MASTSIF <https://github.com/ralna/SIF>`_. To keep things simple, clone all three packages into the same directory:
 
  .. code-block:: bash
 
@@ -146,7 +146,7 @@ CUTEst can now be installed using the `meson build system <https://mesonbuild.co
     $ cd cutest
     $ git clone https://github.com/ralna/SIFDecode ./sifdecode
     $ git clone https://github.com/ralna/CUTEst ./cutest
-    $ git clone https://bitbucket.org/optrove/sif ./mastsif
+    $ git clone https://github.com/ralna/SIF ./mastsif
 
 Note that :code:`mastsif` contains all the test problem definitions and
 is therefore quite large. If you're short on space you may want to copy
@@ -233,7 +233,7 @@ Then you can easily install :code:`gfortran` and :code:`gcc`:
 
     $ brew install gcc
 
-Next you will need to install four packages: `ARCHDefs <https://github.com/ralna/ARCHDefs>`_, `SIFDecode <https://github.com/ralna/SIFDecode>`_, `CUTEst <https://github.com/ralna/CUTEst>`_ and `MASTSIF <https://bitbucket.org/optrove/sif>`_. To keep things simple, install all four packages in the same directory:
+Next you will need to install four packages: `ARCHDefs <https://github.com/ralna/ARCHDefs>`_, `SIFDecode <https://github.com/ralna/SIFDecode>`_, `CUTEst <https://github.com/ralna/CUTEst>`_ and `MASTSIF <https://github.com/ralna/SIF>`_. To keep things simple, install all four packages in the same directory:
 
  .. code-block:: bash
 
@@ -242,7 +242,7 @@ Next you will need to install four packages: `ARCHDefs <https://github.com/ralna
     $ git clone https://github.com/ralna/ARCHDefs ./archdefs
     $ git clone https://github.com/ralna/SIFDecode ./sifdecode
     $ git clone https://github.com/ralna/CUTEst ./cutest
-    $ git clone https://bitbucket.org/optrove/sif ./mastsif
+    $ git clone https://github.com/ralna/SIF ./mastsif
 
 Note that :code:`mastsif` contains all the test problem definitions and
 is therefore quite large. If you're short on space you may want to copy
@@ -291,7 +291,7 @@ CUTEst can be installed into its own Docker container. Create a file named :code
     RUN git clone https://github.com/ralna/ARCHDefs ./archdefs
     RUN git clone https://github.com/ralna/SIFDecode ./sifdecode
     RUN git clone https://github.com/ralna/CUTEst ./cutest
-    RUN git clone https://bitbucket.org/optrove/sif ./mastsif
+    RUN git clone https://github.com/ralna/SIF ./mastsif
 
     ENV ARCHDEFS /cutest/archdefs/
     ENV SIFDECODE /cutest/sifdecode/
